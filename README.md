@@ -11,7 +11,9 @@
 cp .env.example .env
 ```
 
-必要に応じて `.env` を編集してください（Basic認証やDBパスワードなど）。
+`.env.example` は **サンプル値**（例: `admin/admin`, `password`）なので、`.env` を作成したら **必ず自分用の値に変更**してください（Basic認証やDBパスワードなど）。
+
+また、`.env` はローカル用の秘密情報なので **Gitにコミットしない**でください（`.gitignore` 済み）。
 
 ### 2) 起動
 
